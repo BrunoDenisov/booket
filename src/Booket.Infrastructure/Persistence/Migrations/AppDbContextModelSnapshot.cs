@@ -192,6 +192,10 @@ namespace Booket.Infrastructure.Persistence.Migrations
                                 .HasColumnType("integer")
                                 .HasColumnName("policy_max_advance_days");
 
+                            b1.Property<int?>("MaxUpcomingBookingsPerCustomer")
+                                .HasColumnType("integer")
+                                .HasColumnName("policy_max_upcoming_bookings_per_customer");
+
                             b1.Property<TimeSpan>("MinLeadTime")
                                 .HasColumnType("interval")
                                 .HasColumnName("policy_min_lead_time");

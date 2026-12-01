@@ -16,4 +16,9 @@ public sealed record BookingPolicy
 
     /// <summary>Slot start times are aligned to this grid, measured from the start of each working window.</summary>
     public int SlotGranularityMinutes { get; init; } = 15;
+
+    /// <summary>
+    /// Maximum number of upcoming bookings a customer may hold at this business. Null means no limit.
+    /// </summary>
+    public int? MaxUpcomingBookingsPerCustomer { get; init; } = 3;
 }

@@ -25,6 +25,7 @@ internal sealed class BusinessConfiguration : IEntityTypeConfiguration<Business>
             policy.Property(p => p.MaxAdvanceDays).HasColumnName("policy_max_advance_days");
             policy.Property(p => p.CancellationCutoff).HasColumnName("policy_cancellation_cutoff");
             policy.Property(p => p.SlotGranularityMinutes).HasColumnName("policy_slot_granularity_minutes");
+            policy.Property(p => p.MaxUpcomingBookingsPerCustomer).HasColumnName("policy_max_upcoming_bookings_per_customer");
         });
     }
 }
